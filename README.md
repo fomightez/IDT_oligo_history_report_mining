@@ -1,5 +1,5 @@
 # IDT_oligo_history_report_mining
-Python scripts to extract data from downloaded IDT spec sheets for primers/oligonucleotides.
+Python scripts to extract data from downloaded IDT Oligo History Reports for primers/oligonucleotides.
 
 -----
 
