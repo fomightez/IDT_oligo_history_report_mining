@@ -7,6 +7,19 @@ Note that this repo is meant to work along with the Jupyter Notebooks in [my rep
 
 While OCR is good, it is not perfect and you should stick with IDT Oligo History Report mining when you can. The approach in this repo, in particular `idt_primer_download_miner.py`, enables data mined from downloaded Oligo History Reports to easily be combined with those mined from spec sheets, see ['IDT spec sheet mining to make a spreadsheet of primers/oligonucleotides']((https://github.com/fomightez/idt_spec_sheet_processing)) reference above. In fact, see the notebook there for updating your lab's primer list with data collected by mining the IDT Oligo History Reports, and/or spec sheets. Or, also see a related notebook there if you just want to use the mined data to make your first primer list/spreadsheet.
 
+-------
+
+### Details of the software components
+
+The guidance above should be sufficient for most users. This section is meant for those more curious and/or troubleshooting.
+
+These scripts are meant for mining Oligo History Reports downloaded from IDT and compare them to results from those mined from spec sheets. Most users are only going to be interested in `idt_primer_download_miner.py` that gets used in the notebook for updating your primer lists, see `Updating_primer_list_with_data_from_scanned_IDT_Spec_Sheets.ipynb` in ['IDT spec sheet mining to make a spreadsheet of primers/oligonucleotides']((https://github.com/fomightez/idt_spec_sheet_processing))
+
+The scripts:
+- `idt_primer_download_miner.py`- script that mines details from downloaded IDT Oligo History Reports. This script produces a `.csv` file with many details about the primers and how and from where they were mined. There will be one `.csv` produced per set of `.pdf` files of the spec sheets.
+- `mine_idt_primer_download_simply.py` - a simple miner of the downloaded IDT Oligo History Reports that just gets sequence and name and length and Tm and makes a TSV for each oligo. This is only a utility for me to collect information into a primer list/spreadsheet quickly, as what is produced is not directly easily intergrated with established primers lists. For integration, you want  `idt_primer_download_miner.py.
+- `compare4ordered_spec_sheet-derivedVSdownloadedDataSheet.py` - is a utility script I used to compare the results I got from scanned spec sheets vs. what was mined using `mine_idt_primer_download_simply.py` from the downloaeed IDT OLigo History reports. It was for checking results to make sure I was aware where OCR failed and could fix the established primer list I had earlier made with only OCR.
+
 
 ## Related
 
