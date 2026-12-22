@@ -7,6 +7,12 @@ Note that this repo is meant to work along with the Jupyter Notebooks in [my rep
 
 While OCR is good, it is not perfect and you should stick with IDT Oligo History Report mining when you can. The approach in this repo, in particular `idt_primer_download_miner.py`, enables data mined from downloaded Oligo History Reports to easily be combined with those mined from spec sheets, see ['IDT spec sheet mining to make a spreadsheet of primers/oligonucleotides']((https://github.com/fomightez/idt_spec_sheet_processing)) reference above. In fact, see the notebook there for updating your lab's primer list with data collected by mining the IDT Oligo History Reports, and/or spec sheets. Or, also see a related notebook there if you just want to use the mined data to make your first primer list/spreadsheet.
 
+-----
+
+## Demonstration
+
+You can see a demonstration of the main script here, `idt_primer_download_miner.py`, by going to [here](https://github.com/fomightez/idt_spec_sheet_processing) and following the 'HOW-to-USE GUIDE' there to run `Updating_primer_list_with_data_from_scanned_IDT_Spec_Sheets.ipynb` detailed there. The main script here, `idt_primer_download_miner.py`, gets used in the course of that to add data from downloaded Oligo History reports to the established primer list.
+
 -------
 
 ### Details of the software components
