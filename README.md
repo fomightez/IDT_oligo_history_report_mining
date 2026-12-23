@@ -26,6 +26,8 @@ The scripts:
 - `mine_idt_primer_download_simply.py` - a simple miner of the downloaded IDT Oligo History Reports that just gets sequence and name and length and Tm and makes a TSV for each oligo. This is only a utility for me to collect information into a primer list/spreadsheet quickly, as what is produced is not directly easily intergrated with established primers lists. For integration, you want  `idt_primer_download_miner.py.
 - `compare4ordered_spec_sheet-derivedVSdownloadedDataSheet.py` - is a utility script I used to compare the results I got from scanned spec sheets vs. what was mined using `mine_idt_primer_download_simply.py` from the downloaeed IDT OLigo History reports. It was for checking results to make sure I was aware where OCR failed and could fix the established primer list I had earlier made with only OCR.
 
+Check on and then add note about duplex handling .... <--- TO DO still
+
 
 ## Related
 
